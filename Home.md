@@ -1,5 +1,11 @@
-Welcome to the General wiki!
+# Welcome to the General wiki!
 
-Excel
+## Excel
 
-Creating Local PC Server on Wifi
+Filter data in excel like in google sheet regarding freq
+
+Sort out file names with, moving Mr, rearrange
+
+## Creating Local PC Server on Wifi
+
+Note: Transfer files across home network with filezilla - https://www.youtube.com/watch?v=8C35OYhnddc
