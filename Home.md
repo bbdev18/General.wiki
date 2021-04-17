@@ -9,3 +9,7 @@ Sort out file names with, moving Mr, rearrange
 ## Creating Local PC Server on Wifi
 
 Note: Transfer files across home network with filezilla - https://www.youtube.com/watch?v=8C35OYhnddc
+
+## Create GIFs
+
+https://imgflip.com/gif-maker
