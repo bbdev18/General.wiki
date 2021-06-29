@@ -18,3 +18,8 @@ or 470k Ohm pair
 
 https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/how-to-build-an-arduino-energy-monitor-measuring-current-only?redirected=true
 
+References:
+
+https://www.digikey.co.za/product-detail/en/dfrobot/SEN0211/1738-1194-ND/6588615?utm_adgroup=Dev%20Boards&utm_source=google&utm_medium=cpc&utm_campaign=Smart%20Shopping_Product_Development%20Boards&utm_term=&productid=6588615&gclid=EAIaIQobChMI47yBxe_18AIVDt1RCh0kqga6EAQYAyABEgLe5_D_BwE
+
+https://www.the-diy-life.com/simple-arduino-home-energy-meter/
