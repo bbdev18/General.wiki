@@ -4,6 +4,13 @@ https://github.com/teo666/Universal-Motor-Controller
 
 https://create.arduino.cc/projecthub/saulius-bandzevicius/arduino-based-universal-ac-motor-speed-controller-a4ceaf
 
+Digital Audio AC AMp
+
+Arduino TRIAC
+
+https://www.circuitar.com/nanoshields/modules/triac/
+
+
 # Writing to EEPROM
 
 Condition data, less writes to eeprom, if val is 100+- similar don't overwrite.
