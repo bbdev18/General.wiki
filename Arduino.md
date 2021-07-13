@@ -1,3 +1,9 @@
+# Writing to EEPROM
+
+Condition data, less writes to eeprom, if val is 100+- similar don't overwrite.
+
+https://www.makeuseof.com/tag/use-arduino-eeprom-save-data-power-cycles/
+
 # Bluetooth
 
 https://www.aranacorp.com/en/arduino-and-bluetooth-module-hc-06/
