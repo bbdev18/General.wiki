@@ -1,3 +1,9 @@
+# AC Motor Control
+
+https://github.com/teo666/Universal-Motor-Controller
+
+https://create.arduino.cc/projecthub/saulius-bandzevicius/arduino-based-universal-ac-motor-speed-controller-a4ceaf
+
 # Writing to EEPROM
 
 Condition data, less writes to eeprom, if val is 100+- similar don't overwrite.
