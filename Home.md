@@ -16,3 +16,7 @@ Tablet configure: http://onnyx666.blogspot.com/2013/04/tutorial-show-hidden-moni
 ## Create GIFs
 
 https://imgflip.com/gif-maker
+
+## Verify Fake Images:
+
+https://mg.co.za/news/2021-07-12-zumaunrest-how-to-verify-images-on-your-smartphone/
