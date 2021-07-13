@@ -1,3 +1,8 @@
+# Bluetooth
+
+https://www.aranacorp.com/en/arduino-and-bluetooth-module-hc-06/
+
+
 # Current Sensor
 
 Notes:
