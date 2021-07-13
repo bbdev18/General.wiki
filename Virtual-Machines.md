@@ -22,6 +22,13 @@ https://www.howtogeek.com/189974/how-to-share-your-computers-files-with-a-virtua
 
 https://helpdeskgeek.com/virtualization/virtualbox-share-folder-host-guest/
 
+### Mount Guest Additions
+https://www.youtube.com/watch?v=_GC9gyP_nP4
+
+### Create Shared folder and copy clipboard:
+https://www.youtube.com/watch?v=fmjwM2P2cjs
+
+
 Windows Generic Product Key:
 
 https://winaero.com/generic-key-to-install-windows/
