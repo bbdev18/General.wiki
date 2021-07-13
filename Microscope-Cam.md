@@ -1,0 +1,3 @@
+https://m.banggood.com/HD-CMOS-2_0MP-USB-Electronic-Eyepiece-Microscope-Camera-Mounting-Size-23_2mm-with-Ring-Adapters-30mm-30_5mm-p-1600932.html?utm_source=googleshopping&utm_source=googleshopping&utm_medium=cpc_organic&utm_medium=cpc_bgs&gmcCountry=ZA&utm_content=minha&utm_content=xibei&utm_campaign=minha-za-en-mb&utm_campaign=xibei-ssc-za-all-0622&currency=ZAR&cur_warehouse=CN&createTmp=1&gclid=Cj0KCQiAifz-BRDjARIsAEElyGIUVFPzzUfVJGsOgbYJyN4r3A3T25cFDbOFamQ0539mmf6PRw190KQaAkpSEALw_wcB
+
+https://www.bidorbuy.co.za/item/494846619/1_25_inch_Telescope_Digital_Electronic_Eyepiece_Camera_for_Astrophotography_USB_Port.html?gclid=Cj0KCQiAifz-BRDjARIsAEElyGJjsjMN8Xq4Wx4vk6a5mu3vStxiPwvukXk2FEl0-3GErWYq0zEIN2EaAjm_EALw_wcB
