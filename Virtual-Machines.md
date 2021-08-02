@@ -14,6 +14,10 @@ Get OS: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 
 The password to your VM is "Passw0rd!"
 
+### Linux Mint:
+
+https://itsfoss.com/install-linux-mint-in-virtualbox/
+
 ### Ubuntu Virtual Machine:
 
 Sharing folder: https://askubuntu.com/questions/890729/this-location-could-not-be-displayed-you-do-not-have-the-permissions-necessary
