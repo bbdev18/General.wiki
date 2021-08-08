@@ -20,8 +20,28 @@ https://itsfoss.com/install-linux-mint-in-virtualbox/
 
 ### Ubuntu Virtual Machine:
 
-Sharing folder: https://askubuntu.com/questions/890729/this-location-could-not-be-displayed-you-do-not-have-the-permissions-necessary
+Shared folder on Windows OS on Ubuntu/Mint OS VM:
 
+https://gist.github.com/estorgio/0c76e29c0439e683caca694f338d4003
+
+Only did the first few steps until 
+```
+sudo mkdir /media/cdrom
+sudo mount -t iso9660 /dev/cdrom /media/cdrom
+```
+- the last sudo command gave permission error, so I restarted and followed Youtube instructions below:
+
+https://www.youtube.com/watch?v=9-teQnZ8LEY
+
+Other References:
+Sharing folder: https://askubuntu.com/questions/890729/this-location-could-not-be-displayed-you-do-not-have-the-permissions-necessary
+```
+You have to add yourself to the shared folders group in the Ubuntu guest.
+
+sudo adduser $USER vboxsf
+
+Guest OS needs to be restarted after this.
+```
 https://www.howtogeek.com/189974/how-to-share-your-computers-files-with-a-virtual-machine/
 
 https://helpdeskgeek.com/virtualization/virtualbox-share-folder-host-guest/
