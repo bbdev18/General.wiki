@@ -21,7 +21,7 @@ The password to your VM is "Passw0rd!"
 ### Linux Mint:
 
 !!! Make sure usb drive is FAT32 !!!
-- use imgburn or rufus
+- use Universal USB Installer or rufus
 
 https://itsfoss.com/guide-install-linux-mint-16-dual-boot-windows/
 - quickest setup using  imgburn
