@@ -39,6 +39,9 @@ https://itsfoss.com/install-linux-mint-in-virtualbox/
 
 Shared folder on Windows OS on Ubuntu/Mint OS VM:
 
+Worked on ubuntu machine:
+`sudo mount -t vboxsf Vm_Share ~/Desktop/Vm_Share`
+
 https://gist.github.com/estorgio/0c76e29c0439e683caca694f338d4003
 
 Only did the first few steps until 
