@@ -1,6 +1,8 @@
 ## Remote Access
 
-https://helpdeskgeek.com/linux-tips/easiest-way-remotely-connect-linux-mint-os/
+https://www.linuxhelp.com/how-to-setup-vnc-server-on-linux-mint-20
+
+https://www.youtube.com/watch?v=qGa94_dUi9I
 
 ## Virtual Machines
 
