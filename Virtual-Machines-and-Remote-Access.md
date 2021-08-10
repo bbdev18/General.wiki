@@ -1,3 +1,7 @@
+## Remote Access
+
+https://helpdeskgeek.com/linux-tips/easiest-way-remotely-connect-linux-mint-os/
+
 ## Virtual Machines
 
 ### VMWare (Windows)
@@ -15,6 +19,12 @@ Get OS: https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 The password to your VM is "Passw0rd!"
 
 ### Linux Mint:
+
+!!! Make sure usb drive is FAT32 !!!
+
+https://itsfoss.com/guide-install-linux-mint-16-dual-boot-windows/
+
+https://www.tecmint.com/install-linux-mint-alongside-windows-dual-boot-uefi-mode/
 
 https://itsfoss.com/install-linux-mint-in-virtualbox/
 
