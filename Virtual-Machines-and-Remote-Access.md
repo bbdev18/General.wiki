@@ -22,6 +22,21 @@ The password to your VM is "Passw0rd!"
 
 ### Linux Mint:
 
+#### HP i3 + W7 VM:
+
+1. Needed to switch off secure boot
+2. Needed to fix broken install of virtual box as `sudo modprobe vboxdrv` was not there:
+sudo apt-install --reinstall virtualbox-dkms
+sudo apt --fix-broken install
+- not it still showed LBS server not running but that could be because of secure boot
+sudo reboot
+3. Needed to switch graphics controller to VBoxSVGA
+4. Installed guest CD 
+- added it as a optical drive
+- added a shared folder that auto-mounted
+- that worked easy
+5. I tried the `sudo apt-get install mokutil` - asked for pwd and then in reboot also but pwd was not correct?
+
 !!! Make sure usb drive is FAT32 !!!
 - use Universal USB Installer or rufus
 
