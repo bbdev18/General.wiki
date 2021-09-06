@@ -12,6 +12,8 @@ https://randomnerdtutorials.com/esp32-access-point-ap-web-server/
 
 https://randomnerdtutorials.com/esp32-web-server-sent-events-sse/
 
+https://randomnerdtutorials.com/esp32-esp8266-input-data-html-form/
+
 https://www.iotsharing.com/2019/07/copy-data-to-from-spiffs-without-mkspiffs.html
 
 http://www.iotsharing.com/2017/05/how-to-turn-esp32-into-web-server.html
