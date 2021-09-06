@@ -1,6 +1,12 @@
+
+
 # Getting Started
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
+# File Uploader Plugin
+
+https://github.com/me-no-dev/arduino-esp32fs-plugin/releases/
 
 # Analog Input
 https://randomnerdtutorials.com/esp32-adc-analog-read-arduino-ide/
@@ -11,6 +17,8 @@ https://microcontrollerslab.com/adc-esp32-measuring-voltage-example/
 https://randomnerdtutorials.com/esp32-access-point-ap-web-server/
 
 https://randomnerdtutorials.com/esp32-web-server-sent-events-sse/
+
+https://techexplorations.com/blog/esp32/blog-esp32-how-to-retrieve-a-file-from-the-spiffs/
 
 https://randomnerdtutorials.com/esp32-esp8266-input-data-html-form/
 
