@@ -38,9 +38,24 @@ https://randomnerdtutorials.com/esp32-access-point-ap-web-server/
 
 https://randomnerdtutorials.com/esp32-web-server-sent-events-sse/
 
+# File Browser
+
+https://techtutorialsx.com/2019/03/29/esp32-arduino-serving-file-as-attachment/
+
+Vid:
+https://www.youtube.com/watch?v=HjkoB-qa51E&t=5s
+
+https://lastminuteengineers.com/creating-esp32-web-server-arduino-ide/
+
+~~~~~~~~~~~~~~
+
+https://techexplorations.com/blog/esp32/blog-esp32-how-to-retrieve-a-file-from-the-spiffs/
+
 https://techexplorations.com/blog/esp32/blog-esp32-how-to-retrieve-a-file-from-the-spiffs/
 
 https://randomnerdtutorials.com/esp32-esp8266-input-data-html-form/
+
+https://www.dfrobot.com/blog-1244.html
 
 https://www.iotsharing.com/2019/07/copy-data-to-from-spiffs-without-mkspiffs.html
 
