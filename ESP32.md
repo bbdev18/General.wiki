@@ -6,6 +6,7 @@ https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-window
 
 # Write to SPIFFS file
 - Use example code in Arduino for SPIFFS_Test
+- First run test code as I think you need to format it first.
 ```
 
 void loop(){
