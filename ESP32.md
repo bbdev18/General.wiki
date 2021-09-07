@@ -4,6 +4,25 @@
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
+# Write to SPIFFS file
+- Use example code in Arduino for SPIFFS_Test
+```
+
+void loop(){
+    
+  readFile(SPIFFS, "/log.txt");
+  randNumber = random(300);
+  Serial.println(randNumber);
+  delay(1000);
+  buffer = itoa(randNumber, cstr, 10);
+  strcat(buffer,"\n");
+  appendFile(SPIFFS, "/log.txt", buffer);
+  readFile(SPIFFS, "/log.txt"); 
+  
+
+}
+```
+
 # File Uploader Plugin
 
 https://github.com/me-no-dev/arduino-esp32fs-plugin/releases/
