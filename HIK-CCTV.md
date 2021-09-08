@@ -12,4 +12,4 @@ Local: Csir2017
 Bsir2017Hik!
 
 - for App:
-need to login first, not add device with qr code.
+need to login first, add device with qr code + verification code will be asked for.
