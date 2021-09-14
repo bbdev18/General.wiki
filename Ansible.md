@@ -39,11 +39,19 @@ SSH password:
 ```
 Hope this helps!!!"
 
-"https://faun.pub/writing-simple-ansible-playbook-4458d83cedbb
+https://faun.pub/writing-simple-ansible-playbook-4458d83cedbb
 
 https://phoenixnap.com/kb/ansible-playbook
 
 https://docs.nvidia.com/networking-ethernet-software/knowledge-base/Configuration-and-Usage/Automation/Ansible-Simple-Playbook-Example-with-an-FRR-Template/
 
-https://www.guru99.com/ansible-tutorial.html"
+https://www.guru99.com/ansible-tutorial.html
+
+### LocalHost Connection:
+
+https://www.middlewareinventory.com/blog/run-ansible-playbook-locally/
+
+https://gist.github.com/alces/caa3e7e5f46f9595f715f0f55eef65c1
+
+https://askto.pro/question/how-to-connect-to-ansible-localhost
 
