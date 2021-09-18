@@ -42,3 +42,13 @@ Not just in fiqh, not just if you believe food from the people of the book is ha
 
 Objective number three is to show the tolerance of the imams. As an attitude as a value, tolerating each other and tolerating difference. Know imam speaks ill of another imam.
 
+Pg 6
+Even if he thinks ill of him he keeps quiet. Ahmad ibn hanbal said - Anaas 'iyaaalu fii fiqhi al shaafi' - People in fiqh are like children when compared to Imam Shafi. Who is saying this? Imam Ahamd. 
+
+Ashafi, one his teachers was who? - Imam Malik, and another of of Shafi's teachers was Abu Hasan Ashaybani - a student of Abu Hanifa. Abu Hanifa had a summit meeting with Imam Malik. Imam Malik met Imam Shafi and taught him and fund him. These are movement of ideas and funding an dua and blessing under one heading - tolerance. Lets tolerate each other because we are not of the greatest of the Imams, we are far less. The ta'assub - partizan groups, come later at the hands of the students that were more enthusiastic towards their teacher than the teacher was with themselves.
+10:00
+
+Pg 7:
+At the end I will mention how we will sever these 3 objectives.
+
+Let me tell you a story. When I was a younger, I was fascinated by the books by Muhammad Kutub than Sayid Kutub, only later I found how much better Sayid was even in his style. But I still love Muhammad more as I read his books most. Muhammad Kutub wrote many books and the one that influence me was Qabasaat min arasul - "Glimpses from the Prophets sayings" In each chapter he discussed a hadith and then a new view of that hadith. For example, he talks about the importance of Ihsaan, doing something properly even when you slaughter. So your not torturing the animal. Another one, if you have a seed and the day of judgement came, plant it, dont say it will never grow, then there is no hope. Do your job and leave it Allah. And other hadith. I was looking for strange ideas which he represented - M. Kutub. When I talk about stress and exams I quote the hadith- when you have a seed plant it. There needs to be optimism, love and caring - dont worry to much about the consequences they will happen you still need to plant it. But you need tawaqul. Plant the seed and let it grow.
