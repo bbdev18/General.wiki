@@ -1,7 +1,4 @@
-TOC:
-2
-Historical
-
+# TOC:
 Table of contents
 1
 An introduction and historical context
@@ -104,7 +101,7 @@ Imam Ahmad - In Society:
 - Social manners
 - Political attitudes
 
-
+# Pages
 Pg 1
 
 The four great imams, Imam Abu Hanifa, Malik, Shafi, and Hanbal are regarded as the founders of Islamic jurisprudence and fiqh. This series looks at a different dimension when presenting these imams by focusing on their characters and personal interactions with their families, teachers, students, and with society at large. It aims to reemphasize their strong relevance to a wider muslim audience who might possess an interest beyond the sphere of fiqh.
