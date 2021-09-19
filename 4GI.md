@@ -1,3 +1,110 @@
+TOC:
+2
+Historical
+
+Table of contents
+1
+An introduction and historical context
+The Umayyad and Abbasid Periods
+Islamic Groups and Trends
+The Muslim City: Kufa, Baghdad, and Madina
+
+2
+Imam Abu Hanifa
+- The Person
+- His household
+- His mother
+- Kufa
+- His turning point
+- Characteristcs: Self control, Brave, Organised, Devout...Outgoing, Disciplined
+
+3
+Imam Abu Hanifa's Teachers and Students:
+- His Teachers:
+-- Hammad and Etiquettes of Respect
+- His studends:
+-- Abu Yusuf 
+-- Al Shaybani
+- The etiquettes of love and care for Sacred Knowledge
+
+4 
+Imam Abu Hanifa in Society:
+- Debates
+- A loving heart
+-- Drunk neighbor
+- An honest merchant
+-- Assistant not notifying buyer of defect
+-- Not praising products
+-- Trading rules:
+--- Not making more than a certain amount
+--- Poor, orphan...
+
+5 
+Imam Malik - Person:
+- His Household
+- His turning point
+- Veneration of the sunnah
+
+6
+Imam Malik - Teachers and Studens:
+- Teachers:
+-- Al-Rai': Elegance
+-- Hormoz: I don't know
+-- Nafi': Patience
+-- Zuhri: Dedication
+-- Al-Sadiq and al-Munkadir: Piety
+- His Students:
+-- Al-Qasim-Independence
+-- Ibn Wahab: Focus
+-- Imam Shafi 
+
+7
+Imam Malik - Society
+- Attitude towards the Rulers
+- Respect for scholards and scholarship
+- Imprisonment and torture
+
+8
+Imam Shafi - The Person:
+- A noble orphan
+- A patient mother
+- His turning point
+- Meeting Imam Malik
+- A man of insight
+
+9
+Imam Shafi - Teachers and Students:
+- Mecca, Baghdad, Egypt
+- Love and care for students
+- His illness and death
+
+10
+Imam Shafi - In Society:
+- A man of the people
+- Generoisty
+- Sense of humour
+
+11
+Imam Ahmad - The person:
+- An orphan who loves his mother
+- A teenager
+- His sons
+- A man of independence and self control
+
+12
+Imam Ahmad - The ordeal:
+The Creation of the Quran
+Arrest and Torture
+Death
+
+13
+Imam Ahmad - In Society:
+- His love for the poeple
+- His love for the poor
+- Social manners
+- Political attitudes
+
+
 Pg 1
 
 The four great imams, Imam Abu Hanifa, Malik, Shafi, and Hanbal are regarded as the founders of Islamic jurisprudence and fiqh. This series looks at a different dimension when presenting these imams by focusing on their characters and personal interactions with their families, teachers, students, and with society at large. It aims to reemphasize their strong relevance to a wider muslim audience who might possess an interest beyond the sphere of fiqh.
