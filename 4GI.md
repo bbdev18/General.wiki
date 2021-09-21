@@ -1,10 +1,11 @@
 # TOC:
+
 Table of contents
 1
-An introduction and historical context
-The Umayyad and Abbasid Periods
-Islamic Groups and Trends
-The Muslim City: Kufa, Baghdad, and Madina
+- An introduction and historical context
+- The Umayyad and Abbasid Periods
+- Islamic Groups and Trends
+- The Muslim City: Kufa, Baghdad, and Madina
 
 2
 Imam Abu Hanifa
