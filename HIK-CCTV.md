@@ -1,3 +1,6 @@
+Key Issue on IE:
+https://securitycamcenter.com/fix-invalid-encryption-key-error-hikvision/
+
 Hik Connect
 https://www.youtube.com/watch?v=cMtg3CJfrM8
 
