@@ -6,6 +6,9 @@
 
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
+# ADC Read
+https://microcontrollerslab.com/adc-esp32-measuring-voltage-example/
+
 # Write to SPIFFS file
 - Use example code in Arduino for SPIFFS_Test
 - First run test code as I think you need to format it first.
