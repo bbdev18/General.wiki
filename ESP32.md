@@ -1,4 +1,6 @@
-
+# Board Details
+- ESP Dev Board
+- COM 12
 
 # Getting Started
 
