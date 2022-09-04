@@ -6,6 +6,25 @@ https://www.youtube.com/watch?v=qGa94_dUi9I
 
 ## Virtual Machines
 
+### VMware - ssh and copy from vm to host:
+
+
+https://superuser.com/questions/226689/how-can-i-connect-via-ssh-putty-to-my-vmware-machine-ubuntu
+
+```
+
+
+        In the terminal use command: sudo apt-get install openssh-server
+
+        Switch to bridged networking mode, make that change in the Virtual Machine Control Panel (Edit > Virtual Machine Settings)
+
+        reboot the VM
+
+        Run "ifconfig" command in terminal & get "inet addr" of "eth0"
+
+
+```
+
 ### VMWare (Windows)
 
 https://medium.com/@buildsometech/how-to-install-macos-on-vmware-in-windows-pc-mojave-a79329e057db
